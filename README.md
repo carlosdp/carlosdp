@@ -1,8 +1,8 @@
 ## 🚀 Current (Public) Projects
 
-### [Destroy Robots](https://destroyrobots.com)
+### [REK Robot Fighting](https://rek.tv)
 
-A platform for Robotics AI startups to easily get started with training robotics policies, running simulations etc. from a web-based, collaborative platform.
+Leading the development of robust and entertaining fighting policies for humanoid robots, for sport.
 
 ### Open Source
 - [dioxus-in-bevy](https://github.com/carlosdp/dioxus-in-bevy): an experimental framework for using Dioxus' VDOM and state management inside Bevy
