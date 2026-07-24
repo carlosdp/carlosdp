@@ -1,9 +1,5 @@
 ## 🚀 Current (Public) Projects
 
-### [REK Robot Fighting](https://rek.tv)
-
-Leading the development of robust and entertaining fighting policies for humanoid robots, for sport.
-
 ### Open Source
 - [dioxus-in-bevy](https://github.com/carlosdp/dioxus-in-bevy): an experimental framework for using Dioxus' VDOM and state management inside Bevy
 
