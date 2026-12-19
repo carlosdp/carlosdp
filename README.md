@@ -61,3 +61,7 @@ Turns out people only needed Zoom 🤷‍♂️
 A pivot from Garnet, building community software for DAOs, specifically on top of Ethereum.
 
 Was fun, but yea DAOs didn't really happen (at least not yet)
+
+### Humanoid Robot Fighting
+
+I developed policies to enable controlled humanoid robot fighting for entertainment.
