@@ -1,37 +1,25 @@
 ## 🚀 Current (Public) Projects
 
 ### Open Source
-- [dioxus-in-bevy](https://github.com/carlosdp/dioxus-in-bevy): an experimental framework for using Dioxus' VDOM and state management inside Bevy
+- [SuperGPC](https://www.dollhouserobots.com/posts/super-gpc): training a humanoid autoregressive motion policy fast, on one GPU
+
+<img width="1230" height="692" alt="Humanoid motion policy simulation" src="https://github.com/user-attachments/assets/d9829dbc-3710-4943-949d-e1432e6e6ace" />
 
 _Wanna reach out? DM me on [Twitter/X](https://x.com/the_carlosdp)_
 
 ## 🤓 Interest Areas
 
-### 🦾 Robotics
+### 🦾 Humanoid Robotics
 
-I think this new resurgence in results in robotics, stemming largely from integration with VLMs and other transformers, is really cool. I've wanted to work on hardware projects for a while ("something _real_, actually _in the world_"). I've been building up skills to work on robotics AI, specifically interested in leveraging simulation and other creative methods to expand the set of high-quality demonstration data used to train new models. I think there's a large field of areas that are now more practical to solve problems in with robotics, and that this set of technologies will have massive impacts on the world.
+Humanoid robots are going to be a dominant form factor, especially in consumer-facing use cases. I have an extreme interest in the R&D for developing humanoids that are natural-feeling, lifelike, highly interactive, and have the feeling of a safe competency around humans. I work on projects that deploy humanoids to use cases they can already be deployed to around real people while using that to fund further development to increase the envelope of use cases that can practically be deployed for humanoids.
 
-### ✨ Generative User Interfaces
+### Robotics in Entertainment
 
-I strongly believe the future of user interfaces in computing will look like:
+Entertainment is an attractive category for robotics. Form factors that aren't yet ready for "real work", such as humanoids, are already viable for many entertainment use cases that real people will find valuable and enriching their lives. I find a lot of this work really interesting and compelling to work on. I also think that it's not enough for us to build useful things using AI and robotics. We also have to build things that make it obvious to the general public that these advances are happening and give them the tools to envision what life can look like when the vision of roboticists is fully realized.
 
-```
-User Input (tap,click,etc.) -> AI Model -> Pixels on Screen
-```
+### AI for Story-Driven World Simulation
 
-We're probably also closer to that future than we think, but the last 10% (mainly, making it fast, performant, and cheap) may take a while, even after the capability exists. In the meantime, I'm working on projects that approximate that user experience as close as possible using code generation for user interfaces.
-
-What do apps look like / feel like in a world where the UI isn't predefined by their developers? What becomes better / worse? What are the new challenges this new paradigm brings for developers and users, and what does "design" look like in this new world?
-
-### 📺 Better Broadcasting for E-Sports
-
-It should follow that as video games become more and more popular and pervasive, the audience of people that watch competitive gamers should grow. That _has_ been happening, but I think there's something holding this field back that has been bugging me, and that is the broadcast experience.
-
-There's just something that feels "disconnected" from the action when broadcasters are looking at the standard game's UI in a spectator view, context that is lost and makes it hard to be entertained by what's happening, unless you are such an expert in the game in question that you can parse the situation easily.
-
-You don't need to be an expert in (American 🇺🇸) football to enjoy watching a game of football, or to understand when something really impressive just happened (someone just caught a really long pass, for example). In video games, the visuals we see are rarely as simple as a field where one team is trying to bring a ball to one side of the field, and the other team wants it to go the other direction.
-
-I think that generative AI provides an opportunity to, in real time, create media that makes "what is going on in the game right now" more approachable to viewers, and expand the audience of people that would enjoy watching experts play a game of Starcraft or Valorant, for example.
+When I was younger, I played a lot of EVE Online. I've always been enraptured by the concept of the universal sandbox environments that are not physically real but feel real to the people participating in them. I think there's an opportunity to use AI to remediate state that before would have been impractical to allow participants in such simulated worlds to perform whatever actions they can dream of, while still respecting some digital physics for that world and create compelling experiences, especially in entertainment. An example of this in my work right now, combined with the robotics, is the [Don't Wake the Basilisk](https://dontwakethebasilisk.com) project.
 
 ## ⏰ Past
 
